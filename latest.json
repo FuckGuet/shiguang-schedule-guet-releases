@@ -1,8 +1,8 @@
 {
-    "tag_name":  "v2.2.0-guet.71",
-    "body":  "## 更新内容（v2.2.0-guet.71）\n\n1. **彻底修复校外 / 5G 网络下「校园卡余额」无法认证问题**：\n   - 自动适配校内直连（`pcportal.guet.edu.cn`）与校外 WebVPN（`v.guet.edu.cn/https/\u003c代理前缀\u003e`）双通道，校外 5G 也能无缝查询一卡通余额与消费明细。\n\n---\n\n**APK SHA-256**：`4A6EA1D6CC82377D80B6299B532958EA86037D3099A7CF327FD1561ECFBB92AE`\n**正式签名证书 SHA-256**：`f5d84460ed2ecc09f94d3f5d58d70c9895baf51bcb979463ab57387fd6f9fb55`（与历史版本完全一致，支持应用内直接覆盖升级）",
-    "download_url":  "https://github.com/FuckGuet/shiguang-schedule-guet-releases/releases/download/v2.2.0-guet.71/shiguangschedule-v2.2.0-guet.71-android-universal-release.apk",
-    "sha256":  "4A6EA1D6CC82377D80B6299B532958EA86037D3099A7CF327FD1561ECFBB92AE",
+    "tag_name":  "v2.2.0-guet.72",
+    "body":  "## 更新内容（v2.2.0-guet.72）\n\n1. **实时无缓存更新推送优先**：检查更新优先走无缓存实时镜像源，新版本发布后秒级推送，不再受 CDN 缓存延迟影响。\n2. **退出登录安全加固**：退出统一认证账号时同步清理智慧体育 Token 与本地加密人脸预览、智慧课堂内存/磁盘会话及浏览器指纹，防止切换学号串号。\n3. **隐私备份排除与工程治理**：将 `guet_cas_bfp.xml` 纳入系统云备份/换机排除白名单，收敛公共指纹工具类，补充校园卡双通道 URL 安全单元测试并清理编译告警。\n\n---\n\n**APK SHA-256**：`B6CE664D204EBD78ADD75E0D876C908758C8C81C332C28D9810D1FDB7B885F5B`\n**正式签名证书 SHA-256**：`f5d84460ed2ecc09f94d3f5d58d70c9895baf51bcb979463ab57387fd6f9fb55`（与历史版本完全一致，支持应用内直接覆盖升级）",
+    "download_url":  "https://github.com/FuckGuet/shiguang-schedule-guet-releases/releases/download/v2.2.0-guet.72/shiguangschedule-v2.2.0-guet.72-android-universal-release.apk",
+    "sha256":  "B6CE664D204EBD78ADD75E0D876C908758C8C81C332C28D9810D1FDB7B885F5B",
     "mirror_prefixes":  [
                             "https://gh-proxy.org/",
                             "https://gh-proxy.com/",
