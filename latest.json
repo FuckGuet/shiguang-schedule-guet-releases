@@ -1,0 +1,15 @@
+{
+    "tag_name":  "v2.2.0-guet.69",
+    "body":  "## 更新内容（v2.2.0-guet.69）\n\n1. **国内检查更新秒开 + 彻底防 403 限流**：\n   - 优先通过国内高速 CDN（`cdn.jsdelivr.net` / `testingcf.jsdelivr.net` / `fastly.jsdelivr.net`）与镜像读取公开仓 `latest.json`，不再受校园网共享出口 GitHub API 60次/小时限流影响，同时保留 GitHub API 自动兜底。\n2. **APK 多镜像并发测速选优 + 断流无缝换源续传**：\n   - 内置 4 节点实测可用国内加速镜像池（`gh-proxy.org`、`gh-proxy.com`、`wget.la`、`edgeone.gh-proxy.com`）+ `latest.json` 动态镜像扩展 + GitHub 直连兜底；\n   - 下载前并发探测延迟自动挑选最快线路，途中断流保留断点并携带 `Range` 自动切换下一个加速节点续传；\n   - 更新弹窗与通知栏实时显示当前加速线路名称与下载网速，下载完成后仍强制执行 `APK SHA-256` 完整性校验。\n\n---\n\n**APK SHA-256**：`5F541C2D00028F3DEF790B4046295DB6D50A00BFDC7B063814F3D1A4ABF89DD2`\n**正式签名证书 SHA-256**：`f5d84460ed2ecc09f94d3f5d58d70c9895baf51bcb979463ab57387fd6f9fb55`（与历史版本完全一致，支持应用内直接覆盖升级）",
+    "download_url":  "https://github.com/FuckGuet/shiguang-schedule-guet-releases/releases/download/v2.2.0-guet.69/shiguangschedule-v2.2.0-guet.69-android-universal-release.apk",
+    "sha256":  "5F541C2D00028F3DEF790B4046295DB6D50A00BFDC7B063814F3D1A4ABF89DD2",
+    "mirror_prefixes":  [
+                            "https://gh-proxy.org/",
+                            "https://gh-proxy.com/",
+                            "https://wget.la/",
+                            "https://edgeone.gh-proxy.com/"
+                        ],
+    "mirror_urls":  [
+
+                    ]
+}
