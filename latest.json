@@ -1,8 +1,8 @@
 {
-    "tag_name":  "v2.2.0-guet.70",
-    "body":  "## 更新内容（v2.2.0-guet.70）\n\n1. **校园卡余额统一认证修复与诊断增强**：\n   - 白名单同域 `http://` 反向代理重定向自动安全升级为 `https://`；\n   - 放宽 CAS OAuth2 多跳上限（15 跳）与网络超时（12s / 15s）；\n   - 补充脱敏失败阶段标签（不含任何敏感信息），便于快速定位极端网络或门户跳转异常。\n\n---\n\n**APK SHA-256**：`258424F9D79082F22179DAEEEE94B0B14DB4A44C174734A7F6DFE4AD4C096344`\n**正式签名证书 SHA-256**：`f5d84460ed2ecc09f94d3f5d58d70c9895baf51bcb979463ab57387fd6f9fb55`（与历史版本完全一致，支持应用内直接覆盖升级）",
-    "download_url":  "https://github.com/FuckGuet/shiguang-schedule-guet-releases/releases/download/v2.2.0-guet.70/shiguangschedule-v2.2.0-guet.70-android-universal-release.apk",
-    "sha256":  "258424F9D79082F22179DAEEEE94B0B14DB4A44C174734A7F6DFE4AD4C096344",
+    "tag_name":  "v2.2.0-guet.71",
+    "body":  "## 更新内容（v2.2.0-guet.71）\n\n1. **彻底修复校外 / 5G 网络下「校园卡余额」无法认证问题**：\n   - 自动适配校内直连（`pcportal.guet.edu.cn`）与校外 WebVPN（`v.guet.edu.cn/https/\u003c代理前缀\u003e`）双通道，校外 5G 也能无缝查询一卡通余额与消费明细。\n\n---\n\n**APK SHA-256**：`4A6EA1D6CC82377D80B6299B532958EA86037D3099A7CF327FD1561ECFBB92AE`\n**正式签名证书 SHA-256**：`f5d84460ed2ecc09f94d3f5d58d70c9895baf51bcb979463ab57387fd6f9fb55`（与历史版本完全一致，支持应用内直接覆盖升级）",
+    "download_url":  "https://github.com/FuckGuet/shiguang-schedule-guet-releases/releases/download/v2.2.0-guet.71/shiguangschedule-v2.2.0-guet.71-android-universal-release.apk",
+    "sha256":  "4A6EA1D6CC82377D80B6299B532958EA86037D3099A7CF327FD1561ECFBB92AE",
     "mirror_prefixes":  [
                             "https://gh-proxy.org/",
                             "https://gh-proxy.com/",
