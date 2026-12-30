@@ -1,8 +1,8 @@
 {
-    "tag_name":  "v2.2.0-guet.73",
-    "body":  "## 更新内容（v2.2.0-guet.73）\n\n1. **智慧课堂播放器体验升级**：开启系统音频焦点管理与耳机/蓝牙断开自动暂停，看网课回放不怕切语音或误公放。\n2. **自动清理旧安装包缓存**：升级启动后自动清理 `apk_updates` 中已安装或更旧版本的 44MB 残留缓存，节省手机空间。\n3. **启动自动更新支持「忽略此版」**：自动推送弹窗新增「忽略此版」按钮，暂不想升级时不再反复提醒（手动检查更新不受影响）。\n4. **冷启动与文件导入加固**：外部文件分享导入改为后台线程异步限额读取（10MB 上限防 ANR/OOM）；校园卡与后勤报修服务延迟初始化以加快冷启动首帧速度。\n\n---\n\n**APK SHA-256**：`5D33C7EB8C6EE176110B537DAF26DE7C3956FDA760347DFE5ABD118FDCFF3376`\n**正式签名证书 SHA-256**：`f5d84460ed2ecc09f94d3f5d58d70c9895baf51bcb979463ab57387fd6f9fb55`（与历史版本完全一致，支持应用内直接覆盖升级）",
-    "download_url":  "https://github.com/FuckGuet/shiguang-schedule-guet-releases/releases/download/v2.2.0-guet.73/shiguangschedule-v2.2.0-guet.73-android-universal-release.apk",
-    "sha256":  "5D33C7EB8C6EE176110B537DAF26DE7C3956FDA760347DFE5ABD118FDCFF3376",
+    "tag_name":  "v2.2.0-guet.74",
+    "body":  "## 更新内容（v2.2.0-guet.74）\n\n1. **全站 Soft Mist 前端美术与排版统一升级**：\n   - 统一智慧体育、智慧课堂、后勤报修、校园卡余额、电费与空教室 6 大子页为 Soft Mist 融底顶栏（滚动不变色无断层）、标准图标导航与 Bento 细边圆角卡片；\n   - 智慧课堂与后勤报修分区栏升级为 Soft Mist 悬浮分段胶囊，与桂电主页及悬浮底栏风格一致；\n   - 修复深色模式下智慧体育/智慧课堂硬编码暗色徽章对比度偏低的问题，校园卡金额启用等宽数字排版（`tnum`）。\n2. **并发与内存稳定性加固**：\n   - 修复通用 CAS 调度器吞掉协程取消信号的问题；\n   - 后勤报修附件下载增加 10MB 流式限额与 1600px 降采样解码，防止高清大图 OOM；\n   - 修复智慧课堂全校课程并发拉取时 JWT 过期被误吞为「暂无课程」的问题。\n\n---\n\n**APK SHA-256**：`98855B96DE3CE2475972DBA236A62794312AEA9AB14B0524EB56056451E1AF74`\n**正式签名证书 SHA-256**：`f5d84460ed2ecc09f94d3f5d58d70c9895baf51bcb979463ab57387fd6f9fb55`（与历史版本完全一致，支持应用内直接覆盖升级）",
+    "download_url":  "https://github.com/FuckGuet/shiguang-schedule-guet-releases/releases/download/v2.2.0-guet.74/shiguangschedule-v2.2.0-guet.74-android-universal-release.apk",
+    "sha256":  "98855B96DE3CE2475972DBA236A62794312AEA9AB14B0524EB56056451E1AF74",
     "mirror_prefixes":  [
                             "https://gh-proxy.org/",
                             "https://gh-proxy.com/",
