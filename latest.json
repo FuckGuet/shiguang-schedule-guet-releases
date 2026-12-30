@@ -1,8 +1,8 @@
 {
-    "tag_name":  "v2.2.0-guet.72",
-    "body":  "## 更新内容（v2.2.0-guet.72）\n\n1. **实时无缓存更新推送优先**：检查更新优先走无缓存实时镜像源，新版本发布后秒级推送，不再受 CDN 缓存延迟影响。\n2. **退出登录安全加固**：退出统一认证账号时同步清理智慧体育 Token 与本地加密人脸预览、智慧课堂内存/磁盘会话及浏览器指纹，防止切换学号串号。\n3. **隐私备份排除与工程治理**：将 `guet_cas_bfp.xml` 纳入系统云备份/换机排除白名单，收敛公共指纹工具类，补充校园卡双通道 URL 安全单元测试并清理编译告警。\n\n---\n\n**APK SHA-256**：`B6CE664D204EBD78ADD75E0D876C908758C8C81C332C28D9810D1FDB7B885F5B`\n**正式签名证书 SHA-256**：`f5d84460ed2ecc09f94d3f5d58d70c9895baf51bcb979463ab57387fd6f9fb55`（与历史版本完全一致，支持应用内直接覆盖升级）",
-    "download_url":  "https://github.com/FuckGuet/shiguang-schedule-guet-releases/releases/download/v2.2.0-guet.72/shiguangschedule-v2.2.0-guet.72-android-universal-release.apk",
-    "sha256":  "B6CE664D204EBD78ADD75E0D876C908758C8C81C332C28D9810D1FDB7B885F5B",
+    "tag_name":  "v2.2.0-guet.73",
+    "body":  "## 更新内容（v2.2.0-guet.73）\n\n1. **智慧课堂播放器体验升级**：开启系统音频焦点管理与耳机/蓝牙断开自动暂停，看网课回放不怕切语音或误公放。\n2. **自动清理旧安装包缓存**：升级启动后自动清理 `apk_updates` 中已安装或更旧版本的 44MB 残留缓存，节省手机空间。\n3. **启动自动更新支持「忽略此版」**：自动推送弹窗新增「忽略此版」按钮，暂不想升级时不再反复提醒（手动检查更新不受影响）。\n4. **冷启动与文件导入加固**：外部文件分享导入改为后台线程异步限额读取（10MB 上限防 ANR/OOM）；校园卡与后勤报修服务延迟初始化以加快冷启动首帧速度。\n\n---\n\n**APK SHA-256**：`5D33C7EB8C6EE176110B537DAF26DE7C3956FDA760347DFE5ABD118FDCFF3376`\n**正式签名证书 SHA-256**：`f5d84460ed2ecc09f94d3f5d58d70c9895baf51bcb979463ab57387fd6f9fb55`（与历史版本完全一致，支持应用内直接覆盖升级）",
+    "download_url":  "https://github.com/FuckGuet/shiguang-schedule-guet-releases/releases/download/v2.2.0-guet.73/shiguangschedule-v2.2.0-guet.73-android-universal-release.apk",
+    "sha256":  "5D33C7EB8C6EE176110B537DAF26DE7C3956FDA760347DFE5ABD118FDCFF3376",
     "mirror_prefixes":  [
                             "https://gh-proxy.org/",
                             "https://gh-proxy.com/",
